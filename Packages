@@ -1,22 +1,162 @@
 Package: bpss
-Version: 2.4.0
+Version: 2.5.0
 Architecture: all
 Maintainer: BPSS contributors
-Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.43.0), bpss-sheet (>= 0.27.0), bpss-slides (>= 0.16.0), bpss-paint (>= 1.18.0), bpss-model (>= 2.13.0), bpss-music (>= 1.1.0), bpss-video (>= 0.23.0)
+Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.43.0), bpss-sheet (>= 0.27.0), bpss-slides (>= 0.16.0), bpss-paint (>= 1.18.0), bpss-model (>= 2.13.0), bpss-music (>= 1.1.0), bpss-video (>= 0.23.0), bpss-assistant (>= 0.1.0)
 Conflicts: folio-studio, folio-suite
 Replaces: folio-studio, folio-suite
-Filename: ./bpss_2.4.0_all.deb
-Size: 3648
-MD5sum: 2733044c5f7c93affb0ecc871009c9de
-SHA1: 9763855440dd56d3b6c508d9cebc0a102ff84889
-SHA256: c167eb432933ebdd4bd534451218821a23e1f51160de1d27844ef5d2944206b9
+Filename: ./bpss_2.5.0_all.deb
+Size: 3704
+MD5sum: 3462b42dd2b8adb9a7e14fc3f0985b5b
+SHA1: 4d2091a2afb18f1540a6a933ed8fcbe38057011c
+SHA256: eb3cb52f1f2e52f4394161303ccf1b51e0bcd56a64489e27c3da76a91a6e54c5
 Section: metapackages
 Priority: optional
 Description: Basic Productivity Software Suite
  Installs the suite's apps together: Word Processor, Spreadsheet,
- Presentations, Paint, 3D Modeler, Music Player and Video Editor.
+ Presentations, Paint, 3D Modeler, Music Player, Video Editor and
+ BPSS Assistant.
  Updates come from the suite's package source through the normal
  Software Updater.
+
+Package: bpss-assistant
+Version: 0.1.0
+Architecture: all
+Maintainer: BPSS contributors
+Installed-Size: 312
+Depends: python3 (>= 3.12), python3 (<< 3.13), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, gir1.2-xapp-1.0 | gir1.2-ayatanaappindicator3-0.1, gstreamer1.0-plugins-good, gstreamer1.0-libav, espeak-ng, pulseaudio-utils | pipewire-bin, fonts-dejavu-core, bpss-assistant-runtime (>= 1.0.0), bpss-assistant-speech (>= 1.0.0), bpss-assistant-whisper-1 (>= 1.0.0), bpss-assistant-whisper-2 (>= 1.0.0)
+Recommends: yt-dlp, bpss-assistant-voice-norman (>= 1.0.0), bpss-assistant-voice-aru (>= 1.0.0), bpss-assistant-voice-northern-english-male (>= 1.0.0)
+Filename: ./bpss-assistant_0.1.0_all.deb
+Size: 54748
+MD5sum: 420db2ab81435f8b395f7aa8b1fa4139
+SHA1: a7d0a57804fc2e935673f0d95e18388631eb16fd
+SHA256: c3a68b11e5805f8442aee95dcdb08a96aafd399deffe7bb0af59680b40b4f845
+Section: utils
+Priority: optional
+Description: voice assistant for timers, reminders, schedules and songs
+ Give it a name and talk to it: set several named timers, ask how long is
+ left, set one-off and repeating reminders, program schedules (daily, chosen
+ weekdays, monthly), and play a song on YouTube Music in your web browser.
+ It listens only for its own name, so two people's assistants with different
+ names can sit side by side. Speech is understood on this computer (Vosk and
+ Whisper) and answered with a Piper voice; audio is never recorded or kept.
+
+Package: bpss-assistant-runtime
+Version: 1.0.0
+Architecture: amd64
+Maintainer: BPSS contributors
+Installed-Size: 285216
+Depends: python3 (>= 3.12), python3 (<< 3.13), libc6 (>= 2.28), libgomp1
+Filename: ./bpss-assistant-runtime_1.0.0_amd64.deb
+Size: 59637764
+MD5sum: 4e666d3a757ab4a4ac81d20bf3793f4e
+SHA1: a3f6e0cdf55c91761b91a6761ff19905db5c99d4
+SHA256: 119fe808dfc3670c18654995fe335c0f11e0a96c30e4f513be09f8989006614a
+Section: utils
+Priority: optional
+Description: Python libraries for BPSS Assistant
+ Vosk, faster-whisper, CTranslate2, ONNX Runtime, NumPy and what they need,
+ for BPSS Assistant's own use, in /usr/lib/bpss-assistant/vendor. Licences
+ are listed in /usr/share/doc/bpss-assistant-runtime/NOTICE.
+
+Package: bpss-assistant-speech
+Version: 1.0.0
+Architecture: all
+Maintainer: BPSS contributors
+Installed-Size: 131400
+Filename: ./bpss-assistant-speech_1.0.0_all.deb
+Size: 93976560
+MD5sum: 146279a5f472d402eb2c4f41b410f4b9
+SHA1: 6a6e7c0872b70c7f0afd27169188f20b7f5bff88
+SHA256: 6de96ed1959137a92a5bd2b9f7c25de04b78d1571fba17028a341001de8e4650
+Section: utils
+Priority: optional
+Description: listening model and voice for BPSS Assistant
+ Vosk's small US English model (Apache-2.0), which listens for the assistant's
+ name, and the Piper LJSpeech medium voice (trained on the public-domain
+ LJ Speech recordings).
+
+Package: bpss-assistant-voice-aru
+Version: 1.0.0
+Architecture: all
+Maintainer: BPSS contributors
+Installed-Size: 75032
+Filename: ./bpss-assistant-voice-aru_1.0.0_all.deb
+Size: 70710544
+MD5sum: 73223370695665e667f11c1606133899
+SHA1: 270a17a743a50a5ad492c0b5d57adacde5607482
+SHA256: c713bd95c5decd5c0bb8f32a4f0876be8a633a2870db7e579d5c75d4178202a6
+Section: utils
+Priority: optional
+Description: Arthur and Albert, British English male voices for BPSS Assistant
+ Piper voice en_GB-aru-medium (12 readers from the University of Liverpool's
+ ARU speech corpus, CC BY 4.0), of which BPSS Assistant offers reader 12 as
+ Arthur and reader 01 as Albert.
+
+Package: bpss-assistant-voice-norman
+Version: 1.0.0
+Architecture: all
+Maintainer: BPSS contributors
+Installed-Size: 62100
+Filename: ./bpss-assistant-voice-norman_1.0.0_all.deb
+Size: 58097424
+MD5sum: 083abead798ba15ace2da27b6028944d
+SHA1: 54c12ef68cfa4d6e8f56f2c34c66c33d16ad89ea
+SHA256: 7ed1d7c4d464ac5b95c57f499a7625ddbf2e44edb7dcaab110847293a46fbf89
+Section: utils
+Priority: optional
+Description: Norman, an American English male voice for BPSS Assistant
+ Piper voice en_US-norman-medium (MIT), trained by Bryce Beattie on
+ public-domain LibriVox recordings.
+
+Package: bpss-assistant-voice-northern-english-male
+Version: 1.0.0
+Architecture: all
+Maintainer: BPSS contributors
+Installed-Size: 61800
+Filename: ./bpss-assistant-voice-northern-english-male_1.0.0_all.deb
+Size: 57974528
+MD5sum: 45bdd7f073f4aad6c3d9656078e672f8
+SHA1: 64dfb6546c4cefc8f07ee4848dbfefa3ec58d1f9
+SHA256: c3602f2a8a15344746398245dd55a4a3af3618e4ca639cb912cae8bb5b0aff0a
+Section: utils
+Priority: optional
+Description: Northern, a British English male voice for BPSS Assistant
+ Piper voice en_GB-northern_english_male-medium, made from Google's crowdsourced
+ UK and Ireland English dialect recordings (OpenSLR 83, CC BY-SA 4.0); the voice
+ is shared under the same licence.
+
+Package: bpss-assistant-whisper-1
+Version: 1.0.0
+Architecture: all
+Maintainer: BPSS contributors
+Installed-Size: 73452
+Depends: bpss-assistant-whisper-2 (= 1.0.0)
+Filename: ./bpss-assistant-whisper-1_1.0.0_all.deb
+Size: 64408072
+MD5sum: ed7aa7002ac2723089999c485eb2e26e
+SHA1: 5c4e14c41a3a89d51fd3265dc10b0f1447bd5cca
+SHA256: dac6f93008d37d30a096c7659634046bea0c597ab3a8538228674b5800a7c30c
+Section: utils
+Priority: optional
+Description: Whisper speech recognition model for BPSS Assistant (part 1 of 2)
+ OpenAI's Whisper base.en (MIT) in CTranslate2's format, which BPSS Assistant
+ uses to understand requests. The weights come in two packages.
+
+Package: bpss-assistant-whisper-2
+Version: 1.0.0
+Architecture: all
+Maintainer: BPSS contributors
+Installed-Size: 70952
+Filename: ./bpss-assistant-whisper-2_1.0.0_all.deb
+Size: 64960688
+MD5sum: bbc70a243335af2666339c709fe58f57
+SHA1: 848a727b838867f1330b6522ee4bd7f62e8debb9
+SHA256: f1690067699ab90d0333c16182ff5d53361401da718e47a7630c98dbfb9e41d0
+Section: utils
+Priority: optional
+Description: Whisper speech recognition model for BPSS Assistant (part 2 of 2)
+ The second half of Whisper base.en's weights for BPSS Assistant.
 
 Package: bpss-fonts
 Version: 1.0.0
