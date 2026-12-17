@@ -1,15 +1,15 @@
 Package: bpss
-Version: 2.2.0
+Version: 2.3.0
 Architecture: all
 Maintainer: BPSS contributors
-Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.43.0), bpss-sheet (>= 0.27.0), bpss-slides (>= 0.16.0), bpss-paint (>= 1.18.0), bpss-model (>= 2.13.0), bpss-music (>= 0.9.0), bpss-video (>= 0.23.0)
+Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.43.0), bpss-sheet (>= 0.27.0), bpss-slides (>= 0.16.0), bpss-paint (>= 1.18.0), bpss-model (>= 2.13.0), bpss-music (>= 1.0.0), bpss-video (>= 0.23.0)
 Conflicts: folio-studio, folio-suite
 Replaces: folio-studio, folio-suite
-Filename: ./bpss_2.2.0_all.deb
+Filename: ./bpss_2.3.0_all.deb
 Size: 3648
-MD5sum: 47ee47cad424d3056f42aa3d36c8adf9
-SHA1: 8d6f5c220b79537ecf4235167b45bbc6d786cef7
-SHA256: 4549454b93a4deb13ed92451ad2474db27ceae9757c63a2f6153486a05f488ca
+MD5sum: bb3a7ce10ca8da7ebabe36edbae78734
+SHA1: 197160e88d6c7060f96e7106cbfbcc3eeb4327f8
+SHA256: 04f4ccde934fdec6cea7c6c5f013728e64bd674f2c3a0654b50afd50916f25da
 Section: metapackages
 Priority: optional
 Description: Basic Productivity Software Suite
@@ -64,19 +64,19 @@ Description: Native 3D modeler with push/pull, inference and components
  IFC import, and glTF/GLB and 3MF export.
 
 Package: bpss-music
-Version: 0.9.0
+Version: 1.0.0
 Architecture: all
 Maintainer: BPSS contributors
-Installed-Size: 1180
+Installed-Size: 1184
 Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-libav, gstreamer1.0-gtk3, python3-mutagen, librsvg2-common
 Recommends: gstreamer1.0-plugins-ugly, gstreamer1.0-plugins-bad, mkvtoolnix, gir1.2-secret-1, gstreamer1.0-pulseaudio | gstreamer1.0-pipewire, wodim, genisoimage, eject, fonts-crosextra-carlito
 Conflicts: folio-chord
 Replaces: folio-chord
-Filename: ./bpss-music_0.9.0_all.deb
-Size: 175596
-MD5sum: 5c6f9d17471de2eeaa066a49550b2b3f
-SHA1: e0f1e3453d60303bfa953d6287b6d435deff7010
-SHA256: 1d2b38f63500a745385039ec522d2fc95ad84e20cc88e3174fa1a282a3ebf61b
+Filename: ./bpss-music_1.0.0_all.deb
+Size: 175972
+MD5sum: 3cdefa926b7b84a51b79bd278cc398cc
+SHA1: a5b0b7b39ba872e2309f1f50f0fcbe13df085cf1
+SHA256: 969300447f85cb91b78fb81cc905ed41e7978e57ca2b01f75180df26b4ae7790
 Section: sound
 Priority: optional
 Description: music player for music, videos, internet radio and podcasts
