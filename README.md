@@ -1,6 +1,6 @@
 # Basic Productivity Software Suite (BPSS)
 
-Seven desktop apps for Zorin OS, Linux Mint and Ubuntu:
+Eight desktop apps for Zorin OS, Linux Mint and Ubuntu:
 
 | App | Package |
 |---|---|
@@ -11,6 +11,7 @@ Seven desktop apps for Zorin OS, Linux Mint and Ubuntu:
 | 3D Modeler | `bpss-model` |
 | Music Player | `bpss-music` |
 | Video Editor | `bpss-video` |
+| BPSS Assistant (voice: timers, reminders, songs, weather, sums) | `bpss-assistant` |
 
 Everything stays on the computer: no accounts, no cloud, no telemetry. The apps open and save the
 common office formats (.docx, Excel-compatible .xlsx, .pptx, and the OpenDocument formats).

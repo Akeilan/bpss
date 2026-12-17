@@ -17,7 +17,9 @@ OLD_KEYS="/usr/share/keyrings/folio-studio-archive-keyring.gpg /usr/share/keyrin
 OLD_REPOS="/var/lib/folio-studio /var/lib/folio-suite"
 OLD_PACKAGES="folio-studio folio-suite folio-page folio-writer folio-sheet folio-sheets folio-show folio-deliver
               folio-draw folio-gable folio-chord folio-reel folio-fonts folio-post folio-cork"
-NEW_PACKAGES="bpss bpss-writer bpss-sheet bpss-slides bpss-paint bpss-model bpss-music bpss-video bpss-fonts"
+NEW_PACKAGES="bpss bpss-writer bpss-sheet bpss-slides bpss-paint bpss-model bpss-music bpss-video bpss-assistant bpss-fonts
+              bpss-assistant-runtime bpss-assistant-speech bpss-assistant-whisper-1 bpss-assistant-whisper-2
+              bpss-assistant-voice-norman bpss-assistant-voice-aru bpss-assistant-voice-northern-english-male"
 if [ "$1" = "--remove" ]; then
   for p in $NEW_PACKAGES $OLD_PACKAGES; do
     dpkg -s "$p" >/dev/null 2>&1 && apt-get -y purge "$p" || true
