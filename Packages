@@ -1,15 +1,15 @@
 Package: bpss
-Version: 2.0.2
+Version: 2.1.0
 Architecture: all
 Maintainer: BPSS contributors
-Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.41.0), bpss-sheet (>= 0.25.0), bpss-slides (>= 0.14.0), bpss-paint (>= 1.16.0), bpss-model (>= 2.11.0), bpss-music (>= 0.7.0), bpss-video (>= 0.21.0)
+Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.42.0), bpss-sheet (>= 0.26.0), bpss-slides (>= 0.15.0), bpss-paint (>= 1.17.0), bpss-model (>= 2.12.0), bpss-music (>= 0.8.0), bpss-video (>= 0.22.0)
 Conflicts: folio-studio, folio-suite
 Replaces: folio-studio, folio-suite
-Filename: ./bpss_2.0.2_all.deb
+Filename: ./bpss_2.1.0_all.deb
 Size: 3648
-MD5sum: 817012bc10648247d4b46e0841e8a4cb
-SHA1: 4d5e1b408dc7be5559aa573ab8c08620d3fed50f
-SHA256: e1e449ece97b10805d6bce870c422bab4c3bd40b7f0919a27a05bac0e6972fc9
+MD5sum: c2e9ecb61276d4ed5160377853629361
+SHA1: 1babbc64e02276b8b65376b4d66c4b59e51f42f5
+SHA256: 7adc51fd16a4b6db094b464d7fbf78cc50fac19ea54f8fc5451f069c908678a3
 Section: metapackages
 Priority: optional
 Description: Basic Productivity Software Suite
@@ -39,19 +39,19 @@ Description: the fonts that ship with the suite
  /usr/share/bpss/fonts, where the apps look for them.
 
 Package: bpss-model
-Version: 2.11.0
+Version: 2.12.0
 Architecture: amd64
 Maintainer: BPSS contributors
-Installed-Size: 4128
-Depends: libc6 (>= 2.35), libgcc-s1 (>= 3.0), libglu1-mesa | libglu1, libqt6core6 (>= 6.2.0), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.2.0), libqt6opengl6 (>= 6.1.2), libqt6openglwidgets6 (>= 6.1.2), libqt6printsupport6 (>= 6.1.2), libqt6svg6 (>= 6.2.0), libqt6widgets6 (>= 6.2.0), libqt6xml6 (>= 6.1.2), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4), qt6-qpa-plugins, fonts-crosextra-carlito
+Installed-Size: 4148
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglu1-mesa | libglu1, libqt6core6t64 (>= 6.4.0), libqt6dbus6t64 (>= 6.3.0), libqt6gui6t64 (>= 6.4.0), libqt6opengl6t64 (>= 6.1.2), libqt6openglwidgets6t64 (>= 6.1.2), libqt6printsupport6t64 (>= 6.1.2), libqt6svg6 (>= 6.2.0), libqt6widgets6t64 (>= 6.3.0), libqt6xml6t64 (>= 6.1.2), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4), qt6-qpa-plugins, fonts-crosextra-carlito
 Recommends: qt6-image-formats-plugins, qt6-wayland
 Conflicts: gable, folio-gable
 Replaces: gable, folio-gable
-Filename: ./bpss-model_2.11.0_amd64.deb
-Size: 1336292
-MD5sum: 34a6c0b312be75bc2e9d09753cb489e4
-SHA1: daf0136987d15dabe8d2e248d1efe0237ba30897
-SHA256: b5a62a91ffe710d973fefde4e51affaa971f968cb2fdfd4436419116eb579126
+Filename: ./bpss-model_2.12.0_amd64.deb
+Size: 1350036
+MD5sum: a00a7f8fb212e6fb7b2e2961e6f517b6
+SHA1: b671e37597c60c6c2ba0863d61064b17a1a337e1
+SHA256: 0c5a3fde9a9b7afb4b5aa6917de6c39482f5c47b2ecdc8bace603bfdeedb772c
 Section: graphics
 Priority: optional
 Description: Native 3D modeler with push/pull, inference and components
@@ -64,7 +64,7 @@ Description: Native 3D modeler with push/pull, inference and components
  IFC import, and glTF/GLB and 3MF export.
 
 Package: bpss-music
-Version: 0.7.0
+Version: 0.8.0
 Architecture: all
 Maintainer: BPSS contributors
 Installed-Size: 1180
@@ -72,11 +72,11 @@ Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2
 Recommends: gstreamer1.0-plugins-ugly, gstreamer1.0-plugins-bad, mkvtoolnix, gir1.2-secret-1, gstreamer1.0-pulseaudio | gstreamer1.0-pipewire, wodim, genisoimage, eject, fonts-crosextra-carlito
 Conflicts: folio-chord
 Replaces: folio-chord
-Filename: ./bpss-music_0.7.0_all.deb
-Size: 175404
-MD5sum: 976358ccca9e346430f71d770f1c5c01
-SHA1: 0e23fd64b8114cf6afd558de1ba83df5e48c44b4
-SHA256: 4e0532e7b855633a5910e9c7c0ec922cf76019c273f80f0088356b84f31cad13
+Filename: ./bpss-music_0.8.0_all.deb
+Size: 175360
+MD5sum: dd025d2c3ff1ca80c49903fc113d6505
+SHA1: 5e2139cca6361faa38b6a6fcc65f57b7e86b5428
+SHA256: ff72974e70d79ca40a278e361f3e5e8bb359d1a54904095a35b302c2c9262118
 Section: sound
 Priority: optional
 Description: music player for music, videos, internet radio and podcasts
@@ -89,19 +89,19 @@ Description: music player for music, videos, internet radio and podcasts
  a classic small-player look with skins. No account is needed.
 
 Package: bpss-paint
-Version: 1.16.0
+Version: 1.17.0
 Architecture: amd64
 Maintainer: BPSS contributors
-Installed-Size: 15596
-Depends: libc6 (>= 2.35), libgcc-s1, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxcb1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, bpss-fonts
+Installed-Size: 16236
+Depends: libc6 (>= 2.39), libgcc-s1, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxcb1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, bpss-fonts
 Recommends: cups-client, xdg-utils, fonts-dejavu-core, wl-clipboard, xclip, sane-utils, ffmpeg
 Conflicts: folio-draw
 Replaces: folio-draw
-Filename: ./bpss-paint_1.16.0_amd64.deb
-Size: 4984044
-MD5sum: 76e11a69049995f60c21243297368e87
-SHA1: 4b56ad2bd95a2f2605ebe08fc4dbeaa1ea82cff1
-SHA256: ae9a6513bfb4ddb1bfde6cc9123f13adff45ffc39fb44b2acfbf6ba6ae961744
+Filename: ./bpss-paint_1.17.0_amd64.deb
+Size: 5187952
+MD5sum: 89eac7878991790652b39ab4217c8fbd
+SHA1: 3fe62013726caf9d0499a8803cffe06e6493631d
+SHA256: 4fdfb8c8fe1e70f89c8acd60cce0bfe351c5c004a7c596944192d0515c0c8112
 Section: graphics
 Priority: optional
 Description: pictures, with layers and machine embroidery
@@ -117,20 +117,20 @@ Description: pictures, with layers and machine embroidery
  library. Everything stays on this computer.
 
 Package: bpss-sheet
-Version: 0.25.0
+Version: 0.26.0
 Architecture: amd64
 Maintainer: BPSS contributors
 Installed-Size: 4604
-Depends: python3 (>= 3.10), libc6 (>= 2.34), libcairo2, libpango-1.0-0, libpangocairo-1.0-0, libglib2.0-0, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-poppler-0.18, librsvg2-common, python3-cryptography, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation
+Depends: python3 (>= 3.10), libc6 (>= 2.35), libcairo2, libpango-1.0-0, libpangocairo-1.0-0, libglib2.0-0, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-poppler-0.18, librsvg2-common, python3-cryptography, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation
 Recommends: xdg-utils, python3-pyodbc, unixodbc, libhunspell-1.7-0, hunspell-en-us | hunspell-dictionary, mythes-en-us | mythes-thesaurus
 Suggests: libreoffice-calc-nogui | libreoffice-calc
 Conflicts: folio-sheet, folio-sheets
 Replaces: folio-sheet, folio-sheets
-Filename: ./bpss-sheet_0.25.0_amd64.deb
-Size: 4211544
-MD5sum: 99717d68ee289d7a5816249256fb76f5
-SHA1: b5801730528071310ce91b0271929b5d04fbee39
-SHA256: 2749874c9b198d830b3617c396c320a63c019861d236797379a44c5acf0cd37e
+Filename: ./bpss-sheet_0.26.0_amd64.deb
+Size: 4211312
+MD5sum: 892cc2de2966335a7fa90f8169c06a51
+SHA1: 5645f65258b8cbc3505f6b6c4908cda6a33edd31
+SHA256: 0e757ef40509d214967c438660be2eddf4b407e2cb74e853704d451c31bc8291
 Section: editors
 Priority: optional
 Description: spreadsheet with a ribbon, .xlsx as its native format
@@ -139,20 +139,20 @@ Description: spreadsheet with a ribbon, .xlsx as its native format
  it lossless: whatever it doesn't understand is saved back untouched.
 
 Package: bpss-slides
-Version: 0.14.0
+Version: 0.15.0
 Architecture: amd64
 Maintainer: BPSS contributors
-Installed-Size: 18456
+Installed-Size: 18712
 Depends: python3 (>= 3.10), libc6 (>= 2.34), libcairo2, libfreetype6, libpango-1.0-0, libpangocairo-1.0-0, libglib2.0-0, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, librsvg2-common, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation, python3-cryptography, python3-shapely, fontconfig
 Recommends: xdg-utils, python3-enchant, hunspell-en-us | hunspell-dictionary, mythes-en-us | mythes-dictionary, bpss-video | ffmpeg, gir1.2-gstreamer-1.0, gstreamer1.0-gtk3, gstreamer1.0-plugins-good, gstreamer1.0-libav
 Suggests: libreoffice-impress-nogui | libreoffice-impress
 Conflicts: folio-show, folio-deliver
 Replaces: folio-show, folio-deliver
-Filename: ./bpss-slides_0.14.0_amd64.deb
-Size: 4755748
-MD5sum: ef63ce2eafa80fe86bfcf213f6bc5cda
-SHA1: d19f651b3ba901d713c7dc441ab20b50917f2255
-SHA256: 454e1683237af58049a9790fd7b888fca9c07991ed5dd5e612af8a084f2d1c6a
+Filename: ./bpss-slides_0.15.0_amd64.deb
+Size: 5358728
+MD5sum: fc6d550951432ef4fcd4386b6d7db45b
+SHA1: 34d067385419c81e446e057ae918b79a9adba03b
+SHA256: b78c03a8bcf92e91709098e8d5ee177d78665eb0acec0186f26ff4de17e7bb72
 Section: editors
 Priority: optional
 Description: presentation program
@@ -164,19 +164,19 @@ Description: presentation program
  Part of the Basic Productivity Software Suite.
 
 Package: bpss-video
-Version: 0.21.0
+Version: 0.22.0
 Architecture: all
 Maintainer: BPSS contributors
-Installed-Size: 4196
+Installed-Size: 4200
 Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gir1.2-ges-1.0, python3-gst-1.0, python3-numpy, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-libav, gstreamer1.0-gtk3, gstreamer1.0-x, librsvg2-common, libx11-6, ffmpeg
 Recommends: gstreamer1.0-pulseaudio | gstreamer1.0-pipewire, gstreamer1.0-pipewire, xdg-desktop-portal, xdg-utils
 Conflicts: folio-reel
 Replaces: folio-reel
-Filename: ./bpss-video_0.21.0_all.deb
-Size: 2817196
-MD5sum: a8369c64b87d13dfbc79c031b4e184a7
-SHA1: 3186bcc730fbc8dbb1b360e9a358959c7c15a537
-SHA256: 7b320616ed6940b8fc47aa4c637562b4bf2ddd6437eeb2dfd4756d9f44cc2fa7
+Filename: ./bpss-video_0.22.0_all.deb
+Size: 2817760
+MD5sum: 2af9fcb6b877cce3b4b12e4c7ee6b348
+SHA1: 83fcd20c2c4021b32e736ab2f0099991fecae8a0
+SHA256: 464cb4aaa7e2fe434c852fb892be48c058d53d6d8c10ddf85631fcd6c0173a3f
 Section: video
 Priority: optional
 Description: video editor
@@ -191,19 +191,19 @@ Description: video editor
  Part of the Basic Productivity Software Suite.
 
 Package: bpss-writer
-Version: 2.41.0
+Version: 2.42.0
 Architecture: amd64
 Maintainer: BPSS contributors
-Installed-Size: 23968
-Depends: python3 (>= 3.10), libc6 (>= 2.34), libcairo2, libfreetype6, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-poppler-0.18, python3-enchant, python3-pil, librsvg2-common, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation
+Installed-Size: 24204
+Depends: python3 (>= 3.10), libc6 (>= 2.35), libcairo2, libfreetype6, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-poppler-0.18, python3-enchant, python3-pil, librsvg2-common, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation
 Recommends: hunspell-en-us | hunspell-dictionary, mythes-en-us, hyphen-en-us, cups-client, xdg-utils, fonts-dejavu-extra, fonts-lmodern, python3-speechd, speech-dispatcher, espeak-ng
 Conflicts: folio-page, folio-writer
 Replaces: folio-page, folio-writer
-Filename: ./bpss-writer_2.41.0_amd64.deb
-Size: 7621680
-MD5sum: 4f36af55e6f777b3999b7cd5b67a8969
-SHA1: f5d707fb1890368c5627e9d5444a8b5f97410efe
-SHA256: 538fd0abd97c1f1e0fdddc437d0341972403988244ef96ba51494a04bd35a208
+Filename: ./bpss-writer_2.42.0_amd64.deb
+Size: 7842800
+MD5sum: 9064b81b3560a38b9d78d3addf715b8d
+SHA1: 44521dcd8b6fbb778a0706586ac43298981830d1
+SHA256: 665e94b8483c1e6fa2dd098659606133e1f5782ff84d2479ae7816e438eee980
 Section: editors
 Priority: optional
 Description: word processor with a ribbon, .docx as its native format
