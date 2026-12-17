@@ -31,11 +31,20 @@ newest() {   # newest .deb of a package in $DEBS
 REPO="$WORK/payload/repo"
 mkdir -p "$REPO"
 DEPENDS=()
-for p in bpss-fonts bpss-writer bpss-sheet bpss-slides bpss-paint bpss-model bpss-music bpss-video; do
+for p in bpss-fonts bpss-writer bpss-sheet bpss-slides bpss-paint bpss-model bpss-music bpss-video bpss-assistant; do
   f="$(newest $p)"
   [ -n "$f" ] || { echo "missing $p in $DEBS" >&2; exit 1; }
   cp "$f" "$REPO/"
   DEPENDS+=("$p (>= $(dpkg-deb -f "$f" Version))")
+  echo "  $(basename "$f")"
+done
+# what BPSS Assistant runs on: its libraries, its listening model and first voice, Whisper in two halves,
+# and its extra voices
+for p in bpss-assistant-runtime bpss-assistant-speech bpss-assistant-whisper-1 bpss-assistant-whisper-2 \
+         bpss-assistant-voice-norman bpss-assistant-voice-aru bpss-assistant-voice-northern-english-male; do
+  f="$(newest $p)"
+  [ -n "$f" ] || { echo "missing $p in $DEBS" >&2; exit 1; }
+  cp "$f" "$REPO/"
   echo "  $(basename "$f")"
 done
 
@@ -55,7 +64,8 @@ Conflicts: folio-studio, folio-suite
 Replaces: folio-studio, folio-suite
 Description: Basic Productivity Software Suite
  Installs the suite's apps together: Word Processor, Spreadsheet,
- Presentations, Paint, 3D Modeler, Music Player and Video Editor.
+ Presentations, Paint, 3D Modeler, Music Player, Video Editor and
+ BPSS Assistant.
  Updates come from the suite's package source through the normal
  Software Updater.
 CTL
