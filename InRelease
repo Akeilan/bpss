@@ -4,20 +4,20 @@ Hash: SHA512
 Origin: BPSS
 Label: Basic Productivity Software Suite
 Suite: stable
-Version: 2.4.0
-Date: Thu, 17 Dec 2026 14:19:46 UTC
+Version: 2.5.0
+Date: Thu, 17 Dec 2026 16:53:41 UTC
 Architectures: amd64 all
 Description: Basic Productivity Software Suite packages
 MD5Sum:
- 1d34863c5f55664e8c1202921669f645 11179 Packages
- 34ddb9d402cf296021b47945c8923bbb 4251 Packages.gz
+ 7cea1dc33d3204ce8f8a899f4b087ef2 17065 Packages
+ 87c95749747515c61bcfba55af898692 6318 Packages.gz
 SHA256:
- cef70e1fc493b7211ec0267006e9e609799c2f86a075b0fd389c2fb6b65477b4 11179 Packages
- 63912790116fa7a5b8cee4c2b2fa54355b568d84e8d85d561a6d180d9b5eaf95 4251 Packages.gz
+ 16731d9ef10a8ff1e5e05039b962607ef1caef12da5e81b12b4c77c1723f5a62 17065 Packages
+ 99029a1216dfff414d45abdb7654a14b493ac907300a302ba9f811df15b88bba 6318 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRVqRepWiXkfB5XApVcr6XBo0hOGgUCayPvggAKCRBcr6XBo0hO
-GlqKAPkBPNpCdr0EXkQRrTty/fLTWjWGfW7biWzaFjDdDsRo0AEArKBR1XVH2PcQ
-4yBQHBXaZ8c0Hauze+xeuROGKM4CwAo=
-=V/kc
+iHUEARYKAB0WIQRVqRepWiXkfB5XApVcr6XBo0hOGgUCayQTlQAKCRBcr6XBo0hO
+GnU7AP0SQAB7GJw/BF4jVj4mA/E5piznmJbzDYMYNK85CkDSwgEA3GLoAFGahNm1
+FTsnbKCA4Cd/3Y4rkUvMoD8zSpWPUwI=
+=ZU1q
 -----END PGP SIGNATURE-----
