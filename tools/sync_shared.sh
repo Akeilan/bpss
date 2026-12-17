@@ -44,6 +44,17 @@ for app in bpss-sheet bpss-slides bpss-music bpss-video; do
   [ -d "$ROOT/$app" ] || continue
   put "$HERE/shared/appearance.py" "$ROOT/$app/${PKG[$app]}/appearance.py"
 done
+# Solarpunk Dream: the light look of the apps that follow the desktop (Writer has it as a theme)
+for app in bpss-sheet bpss-slides bpss-video; do
+  [ -d "$ROOT/$app" ] && put "$HERE/shared/solarpunk.css" "$ROOT/$app/${PKG[$app]}/solarpunk.css"
+done
+# ...and the field round the page or slide (grey, a picture or glass), one setting for the suite
+for app in bpss-writer bpss-slides; do
+  [ -d "$ROOT/$app" ] || continue
+  put "$HERE/shared/backdrop.py" "$ROOT/$app/${PKG[$app]}/backdrop.py"
+  mkdir -p "$ROOT/$app/share/backdrops"
+  put "$HERE/shared/backdrops/river.jpg" "$ROOT/$app/share/backdrops/river.jpg"
+done
 for app in "${!PKG[@]}"; do
   [ -d "$ROOT/$app" ] || continue
   put "$HERE/shared/bpss_os.py" "$ROOT/$app/${PKG[$app]}/bpss_os.py"
