@@ -1,13 +1,13 @@
 Origin: BPSS
 Label: Basic Productivity Software Suite
 Suite: stable
-Version: 2.6.0
-Date: Fri, 18 Dec 2026 23:37:42 UTC
+Version: 2.6.1
+Date: Fri, 18 Dec 2026 23:54:58 UTC
 Architectures: amd64 all
 Description: Basic Productivity Software Suite packages
 MD5Sum:
- c3801ce59eeacae93041126d77c62035 17065 Packages
- 5e53830c5032f55aea1ef6c8950d6c0d 6324 Packages.gz
+ b137c91689b23ec71aa0ff7c3c2395a3 17065 Packages
+ 7e5482cbbe4ac8f8f83bbaffe01e19d9 6326 Packages.gz
 SHA256:
- 249170784b2a1750a877252253dc4502444ff1321df9fd03d8c321fd7e0636c5 17065 Packages
- e424ba7911e31651f4f2dc9eb860711efd1cb0d5021bf6a60593118eab4a0fb1 6324 Packages.gz
+ daf75078beb7cb4962e4e3dabd39a9d2315fbcbf0b8491927b18a973a031f3b5 17065 Packages
+ 559e82224fefc212164ece8f7861436142aef95e7e7b14ddee4dcec40442ea34 6326 Packages.gz
