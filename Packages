@@ -1,15 +1,15 @@
 Package: bpss
-Version: 2.6.2
+Version: 2.6.3
 Architecture: all
 Maintainer: BPSS contributors
-Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.43.0), bpss-sheet (>= 0.27.0), bpss-slides (>= 0.16.0), bpss-paint (>= 1.18.0), bpss-model (>= 2.13.0), bpss-music (>= 1.1.0), bpss-video (>= 0.23.0), bpss-assistant (>= 0.3.2)
+Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.43.0), bpss-sheet (>= 0.27.0), bpss-slides (>= 0.16.0), bpss-paint (>= 1.18.0), bpss-model (>= 2.13.0), bpss-music (>= 1.1.0), bpss-video (>= 0.23.0), bpss-assistant (>= 0.3.3)
 Conflicts: folio-studio, folio-suite
 Replaces: folio-studio, folio-suite
-Filename: ./bpss_2.6.2_all.deb
+Filename: ./bpss_2.6.3_all.deb
 Size: 3700
-MD5sum: baaa0a056c63bda7847af4fa5d8ad891
-SHA1: 306b2b151c389477e7588e1a84a239b0ee1eeb73
-SHA256: ab0c572355350fc51237164d2c0f02a56248010c934d319af219f3560096ef71
+MD5sum: 088609b6bf34619f21cef2e373a63b1e
+SHA1: 8eaeafa1edb72bb62805006e2de813f3c2c5fe7d
+SHA256: 104235f2615c36f49dc68b70f8764d6377462232eaa22792e4eaaef2bbe39081
 Section: metapackages
 Priority: optional
 Description: Basic Productivity Software Suite
@@ -20,17 +20,17 @@ Description: Basic Productivity Software Suite
  Software Updater.
 
 Package: bpss-assistant
-Version: 0.3.2
+Version: 0.3.3
 Architecture: all
 Maintainer: BPSS contributors
-Installed-Size: 412
+Installed-Size: 420
 Depends: python3 (>= 3.12), python3 (<< 3.13), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, gir1.2-xapp-1.0 | gir1.2-ayatanaappindicator3-0.1, gstreamer1.0-plugins-good, gstreamer1.0-libav, espeak-ng, pulseaudio-utils | pipewire-bin, fonts-dejavu-core, bpss-assistant-runtime (>= 1.0.0), bpss-assistant-speech (>= 1.0.0), bpss-assistant-whisper-1 (>= 1.0.0), bpss-assistant-whisper-2 (>= 1.0.0)
 Recommends: yt-dlp, bpss-assistant-voice-norman (>= 1.0.0), bpss-assistant-voice-aru (>= 1.0.0), bpss-assistant-voice-northern-english-male (>= 1.0.0)
-Filename: ./bpss-assistant_0.3.2_all.deb
-Size: 77824
-MD5sum: 47b7e3343ec54a75b63a8af7ad0cf879
-SHA1: b75565ccae3e3c7d628143342ffbac968708e44f
-SHA256: 584bfe3f029ab7c0e2b072ab79c7e9651a63fb30c9523b7fe86dc5b5d0de7757
+Filename: ./bpss-assistant_0.3.3_all.deb
+Size: 79120
+MD5sum: 72d856ac638798de5c98f645fc8460a5
+SHA1: 96095a25aefee9e1cdbe3143a4f265385ee0009a
+SHA256: fcb6b5e4b544c7c36bcdc3693c65ade8e6d3409b01b86061cbf9469e816a9369
 Section: utils
 Priority: optional
 Description: voice assistant for timers, reminders, schedules and songs
