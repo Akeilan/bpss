@@ -1,15 +1,15 @@
 Package: bpss
-Version: 2.6.8
+Version: 2.6.9
 Architecture: all
 Maintainer: BPSS contributors
-Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.43.0), bpss-sheet (>= 0.27.0), bpss-slides (>= 0.16.0), bpss-paint (>= 1.18.0), bpss-model (>= 2.13.0), bpss-music (>= 1.1.0), bpss-video (>= 0.23.0), bpss-assistant (>= 0.3.8)
+Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.43.1), bpss-sheet (>= 0.27.1), bpss-slides (>= 0.16.0), bpss-paint (>= 1.18.0), bpss-model (>= 2.13.1), bpss-music (>= 1.1.0), bpss-video (>= 0.23.1), bpss-assistant (>= 0.3.9)
 Conflicts: folio-studio, folio-suite
 Replaces: folio-studio, folio-suite
-Filename: ./bpss_2.6.8_all.deb
-Size: 3700
-MD5sum: 130e55874af7e94089e045dd9e5d5952
-SHA1: f03d0462888d40f25684a989a147a23d5dcdb934
-SHA256: cb19b5747e6e11d392b567e2a9887f82bd074b0ac52383c286a0ec4d4d3a8f1f
+Filename: ./bpss_2.6.9_all.deb
+Size: 3704
+MD5sum: c5b479e918f76eb8e5c0ccbe20ab34f9
+SHA1: 0b38d7e50c6ba7ae66e7701e9994ab80bcfed85a
+SHA256: 04e6b1aa6c71fbaf32c91e2e4007378e20e2f6d57e598d40864f3005aa340471
 Section: metapackages
 Priority: optional
 Description: Basic Productivity Software Suite
@@ -20,17 +20,17 @@ Description: Basic Productivity Software Suite
  Software Updater.
 
 Package: bpss-assistant
-Version: 0.3.8
+Version: 0.3.9
 Architecture: all
 Maintainer: BPSS contributors
 Installed-Size: 456
 Depends: python3 (>= 3.12), python3 (<< 3.13), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, gir1.2-xapp-1.0 | gir1.2-ayatanaappindicator3-0.1, gstreamer1.0-plugins-good, gstreamer1.0-libav, espeak-ng, pulseaudio-utils | pipewire-bin, fonts-dejavu-core, bpss-assistant-runtime (>= 1.0.0), bpss-assistant-speech (>= 1.0.0), bpss-assistant-whisper-1 (>= 1.0.0), bpss-assistant-whisper-2 (>= 1.0.0)
 Recommends: yt-dlp, bpss-assistant-voice-norman (>= 1.0.0), bpss-assistant-voice-aru (>= 1.0.0), bpss-assistant-voice-northern-english-male (>= 1.0.0)
-Filename: ./bpss-assistant_0.3.8_all.deb
-Size: 83872
-MD5sum: 28bbf1d03b38ddd8db37fd8a5140d21b
-SHA1: 464761dd31811baeed53bcf1df1c4302aab52248
-SHA256: cf4fe221787975b745c75cb977ca30466fa9e8b0b5d8c0ec4e30906cc547463a
+Filename: ./bpss-assistant_0.3.9_all.deb
+Size: 84140
+MD5sum: d56bde8b952d5bb58a74fa06c2a955d3
+SHA1: 373ff4d55b3216bf960868cfd047930e4f90e139
+SHA256: e56c6714b101ab02c9edd60596b863ff5e494a3c79cf1e4afdc105fae69bf345
 Section: utils
 Priority: optional
 Description: voice assistant for timers, reminders, schedules and songs
@@ -179,19 +179,19 @@ Description: the fonts that ship with the suite
  /usr/share/bpss/fonts, where the apps look for them.
 
 Package: bpss-model
-Version: 2.13.0
+Version: 2.13.1
 Architecture: amd64
 Maintainer: BPSS contributors
-Installed-Size: 4152
+Installed-Size: 4156
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglu1-mesa | libglu1, libqt6core6t64 (>= 6.4.0), libqt6dbus6t64 (>= 6.3.0), libqt6gui6t64 (>= 6.4.0), libqt6opengl6t64 (>= 6.1.2), libqt6openglwidgets6t64 (>= 6.1.2), libqt6printsupport6t64 (>= 6.1.2), libqt6svg6 (>= 6.2.0), libqt6widgets6t64 (>= 6.3.0), libqt6xml6t64 (>= 6.1.2), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4), qt6-qpa-plugins, fonts-crosextra-carlito
 Recommends: qt6-image-formats-plugins, qt6-wayland
 Conflicts: gable, folio-gable
 Replaces: gable, folio-gable
-Filename: ./bpss-model_2.13.0_amd64.deb
-Size: 1350916
-MD5sum: 5e13268eb36acd95c5b8c29b7a092533
-SHA1: ff2880078c6478041a663b484003c469d6a40e66
-SHA256: 28df8db264c72e06e66c72c9f42a1c889da06a55b6f6103ed1d49e0c870d6b25
+Filename: ./bpss-model_2.13.1_amd64.deb
+Size: 1351744
+MD5sum: 05ab7ea1aef23091b70c9c8a874276d9
+SHA1: 573f8935d7e141439866a394b8add5b050ddcf57
+SHA256: 010f46a6d0c2ce405913ca3219215745efd7258f0d257664d46a7074d4856986
 Section: graphics
 Priority: optional
 Description: Native 3D modeler with push/pull, inference and components
@@ -257,7 +257,7 @@ Description: pictures, with layers and machine embroidery
  library. Everything stays on this computer.
 
 Package: bpss-sheet
-Version: 0.27.0
+Version: 0.27.1
 Architecture: amd64
 Maintainer: BPSS contributors
 Installed-Size: 4604
@@ -266,11 +266,11 @@ Recommends: xdg-utils, python3-pyodbc, unixodbc, libhunspell-1.7-0, hunspell-en-
 Suggests: libreoffice-calc-nogui | libreoffice-calc
 Conflicts: folio-sheet, folio-sheets
 Replaces: folio-sheet, folio-sheets
-Filename: ./bpss-sheet_0.27.0_amd64.deb
-Size: 4212628
-MD5sum: f31c9f2686e08d920f5cc972e34fc54b
-SHA1: ecd1c668624cf1982f015134eed19c4522db386e
-SHA256: 54f042d44d9d5fac4b8c2ca62413e3dfbdf0593f2eac3e760e674b89781644cf
+Filename: ./bpss-sheet_0.27.1_amd64.deb
+Size: 4216436
+MD5sum: 0e744ab3c0a1c7dd1aaff1d08d5c784b
+SHA1: 0e88014d04d33ff6cbc916e57d519ccbd1891cba
+SHA256: 7d96a88d138abba3711f912e16de1bf9105ebdd71b67e887f59ada30271325ff
 Section: editors
 Priority: optional
 Description: spreadsheet with a ribbon, .xlsx as its native format
@@ -304,7 +304,7 @@ Description: presentation program
  Part of the Basic Productivity Software Suite.
 
 Package: bpss-video
-Version: 0.23.0
+Version: 0.23.1
 Architecture: all
 Maintainer: BPSS contributors
 Installed-Size: 4200
@@ -312,11 +312,11 @@ Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2
 Recommends: gstreamer1.0-pulseaudio | gstreamer1.0-pipewire, gstreamer1.0-pipewire, xdg-desktop-portal, xdg-utils
 Conflicts: folio-reel
 Replaces: folio-reel
-Filename: ./bpss-video_0.23.0_all.deb
-Size: 2817928
-MD5sum: 92e3b3bcac40f43a4278a50ec223a419
-SHA1: 6c78cbb2d0da5d0fdda495d5024864df7c0898fa
-SHA256: 177a1d5786dc2d49ce5f727758827f700c3156288f6a7df7ace59c935a91a5cd
+Filename: ./bpss-video_0.23.1_all.deb
+Size: 2818808
+MD5sum: 6d03502bb498adfabf08933529441d80
+SHA1: e6c2a89467bec3cc43fe32a32305fcdcc84af35a
+SHA256: 10b669da6d263b8c49f63360d0282c7048541acc74942bdab4baf3a5241e9346
 Section: video
 Priority: optional
 Description: video editor
@@ -331,19 +331,19 @@ Description: video editor
  Part of the Basic Productivity Software Suite.
 
 Package: bpss-writer
-Version: 2.43.0
+Version: 2.43.1
 Architecture: amd64
 Maintainer: BPSS contributors
-Installed-Size: 24204
-Depends: python3 (>= 3.10), libc6 (>= 2.35), libcairo2, libfreetype6, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-poppler-0.18, python3-enchant, python3-pil, librsvg2-common, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation
+Installed-Size: 24236
+Depends: python3 (>= 3.10), libc6 (>= 2.35), libcairo2, libfreetype6, python3-gi, python3-gi-cairo, python3-cryptography, gir1.2-gtk-3.0, gir1.2-poppler-0.18, python3-enchant, python3-pil, librsvg2-common, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation
 Recommends: hunspell-en-us | hunspell-dictionary, mythes-en-us, hyphen-en-us, cups-client, xdg-utils, fonts-dejavu-extra, fonts-lmodern, python3-speechd, speech-dispatcher, espeak-ng
 Conflicts: folio-page, folio-writer
 Replaces: folio-page, folio-writer
-Filename: ./bpss-writer_2.43.0_amd64.deb
-Size: 7843556
-MD5sum: 5d7de5a5cb9f5c396c132ab3338176d4
-SHA1: 971a478acc5b66aec1cecb97f748b20b0200ff07
-SHA256: afda500a96738f4072740893af9f0ef91f27ae40c635f546c806c1022652994a
+Filename: ./bpss-writer_2.43.1_amd64.deb
+Size: 7849932
+MD5sum: 8e3100e878796c475e572056a8140c18
+SHA1: 09e4edc7e6b75330748c951ceda391dace4af295
+SHA256: 054f965e9fab64b89172852e0f15c9211ab1d82456d7d299cb4812db9ba39319
 Section: editors
 Priority: optional
 Description: word processor with a ribbon, .docx as its native format
