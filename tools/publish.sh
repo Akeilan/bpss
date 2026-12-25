@@ -36,7 +36,6 @@ cd "$W"
 git add -A
 git -c user.name="BPSS contributors" -c user.email=bpss@localhost commit -qm "BPSS $VER packages
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01L7oDhePMuTSzKAPokorihB"
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
 timeout 900 git push -q "$REMOTE" HEAD:refs/heads/gh-pages
 echo "Published BPSS $VER at $URL: $(git ls-remote "$REMOTE" gh-pages | cut -c1-12)"
