@@ -67,10 +67,10 @@ and failures; the exit code is 0 only when all passed.
 
 ## Testing policy
 
-A release must pass on Ubuntu 22.04 and 24.04 (the bases of Zorin OS and Linux Mint), on X11 and
-Wayland. Every app's `tools/release.sh` runs exactly that: source tests, then the installed package
-on `/srv/jammy`, `/srv/nolo` (22.04 without LibreOffice) and `/srv/noble`, then a Wayland pass on
-24.04. Other operating systems and processors are not part of a release (Product Owner).
+A release must pass on Ubuntu 24.04 on X11. Every app's `tools/release.sh` runs its source tests
+and interface tests on this PC, each on its own virtual display with a private session bus and a
+stand-in printer, so a release run never touches the real screen or printer. Other operating
+systems and processors are not part of a release (Product Owner).
 
 `windows/` is an earlier port. It still uses the suite's old names and is not built or tested by a
 release.
