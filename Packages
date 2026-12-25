@@ -1,15 +1,15 @@
 Package: bpss
-Version: 2.6.12
+Version: 2.6.13
 Architecture: all
 Maintainer: BPSS contributors
-Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.43.4), bpss-sheet (>= 0.27.4), bpss-slides (>= 0.16.3), bpss-paint (>= 1.18.2), bpss-model (>= 2.13.3), bpss-music (>= 1.1.2), bpss-video (>= 0.23.3), bpss-assistant (>= 0.3.10)
+Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.43.4), bpss-sheet (>= 0.27.4), bpss-slides (>= 0.16.4), bpss-paint (>= 1.18.2), bpss-model (>= 2.13.3), bpss-music (>= 1.1.2), bpss-video (>= 0.23.4), bpss-assistant (>= 0.3.10)
 Conflicts: folio-studio, folio-suite
 Replaces: folio-studio, folio-suite
-Filename: ./bpss_2.6.12_all.deb
-Size: 3708
-MD5sum: 38ef4731f39b5551dcc897586a88935d
-SHA1: 8dc606b942d5fca1c3ad4a090a8ac37eef25b31c
-SHA256: 99b840d65bb0d3bd02e35030b6e9e8ac41e05689e8fa9f58f35c78ef9abf9ea4
+Filename: ./bpss_2.6.13_all.deb
+Size: 3716
+MD5sum: 671d40a4b88e003c9d1d48a12c9ad9d7
+SHA1: 9a7d4d7b45efe6a2808aa934f2f1a9074dac52f7
+SHA256: 03a33ed72f7593dadd62bb94b4b2d372fc21f568a04faa5dac59399849035b29
 Section: metapackages
 Priority: optional
 Description: Basic Productivity Software Suite
@@ -279,20 +279,20 @@ Description: spreadsheet with a ribbon, .xlsx as its native format
  it lossless: whatever it doesn't understand is saved back untouched.
 
 Package: bpss-slides
-Version: 0.16.3
+Version: 0.16.4
 Architecture: amd64
 Maintainer: BPSS contributors
-Installed-Size: 13036
+Installed-Size: 13028
 Depends: python3 (>= 3.10), libc6 (>= 2.34), libcairo2, libfreetype6, libpango-1.0-0, libpangocairo-1.0-0, libglib2.0-0, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, librsvg2-common, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation, python3-cryptography, python3-shapely, fontconfig
 Recommends: xdg-utils, python3-enchant, hunspell-en-us | hunspell-dictionary, mythes-en-us | mythes-dictionary, bpss-video | ffmpeg, gir1.2-gstreamer-1.0, gstreamer1.0-gtk3, gstreamer1.0-plugins-good, gstreamer1.0-libav
 Suggests: libreoffice-impress-nogui | libreoffice-impress
 Conflicts: folio-show, folio-deliver
 Replaces: folio-show, folio-deliver
-Filename: ./bpss-slides_0.16.3_amd64.deb
-Size: 5094072
-MD5sum: ea3af3003006321e2432fa56055cef02
-SHA1: dc54b273838ad40697fcd3683771b620c4a3a85e
-SHA256: 7aa5ec0063232843931577f974b5bda74d2fe2460e0798856897b8a5c89359cf
+Filename: ./bpss-slides_0.16.4_amd64.deb
+Size: 5094416
+MD5sum: 75fd681363fbbcb41ce5a88e42515ed2
+SHA1: 774495286d4a25692f1df7b1cf9094a372c52e2b
+SHA256: 0143cf06c97aef030881097936e7fe74e33b0c3e3050ec53e7bbed99d0c660bb
 Section: editors
 Priority: optional
 Description: presentation program
@@ -304,19 +304,19 @@ Description: presentation program
  Part of the Basic Productivity Software Suite.
 
 Package: bpss-video
-Version: 0.23.3
+Version: 0.23.4
 Architecture: all
 Maintainer: BPSS contributors
-Installed-Size: 4216
+Installed-Size: 4220
 Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gir1.2-ges-1.0, python3-gst-1.0, python3-numpy, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-libav, gstreamer1.0-gtk3, gstreamer1.0-x, librsvg2-common, libx11-6, ffmpeg
 Recommends: gstreamer1.0-pulseaudio | gstreamer1.0-pipewire, gstreamer1.0-pipewire, xdg-desktop-portal, xdg-utils
 Conflicts: folio-reel
 Replaces: folio-reel
-Filename: ./bpss-video_0.23.3_all.deb
-Size: 2821308
-MD5sum: fce24f45999772587d26eafee4abb797
-SHA1: 0119ba43b669066f744c93e9e2a97a40480d6b36
-SHA256: 86b540e9e4f3d595dc31ae0db5b778c4e800dcb9ac6f69efc0c8fe611676234c
+Filename: ./bpss-video_0.23.4_all.deb
+Size: 2821552
+MD5sum: bb3420310b3feafb4c7354aa893ce381
+SHA1: dfb319df2f9c5d679eb9fdc81d49167f153c5751
+SHA256: d744545ca4a2b7d2cddf36bdb1282f7ff91f09a048cee7395075fd83bafa16f0
 Section: video
 Priority: optional
 Description: video editor
