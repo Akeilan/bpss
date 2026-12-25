@@ -8,18 +8,20 @@
 # installed, the old package source gone, and an app's settings carried over on first start.
 #   tests/move_check.sh <machine> <old build folder> <new build folder>
 set -u
+HERE="$(cd "$(dirname "$0")/.." && pwd)"
+LOCK=${LOCK:-${TMPDIR:-/tmp}/bpss-dpkg.lock}
 m=${1:?machine, e.g. /srv/jammy}
 OLD=${2:?the previous build folder}
 NEW=${3:?the new build folder}
 OLDRUN=$(ls "$OLD"/*-installer.run | head -1)
 NEWRUN=$(ls "$NEW"/bpss-*-installer.run | head -1)
-/home/claude/mounts.sh >/dev/null 2>&1
+"$HERE/tools/mounts.sh" >/dev/null 2>&1
 rm -rf "$m/tmp/movecheck"; mkdir -p "$m/tmp/movecheck/site"
 cp "$OLDRUN" "$m/tmp/movecheck/old.run"
 cp "$NEWRUN" "$m/tmp/movecheck/new.run"
 cp -r "$NEW/site/." "$m/tmp/movecheck/site/"
 for f in "$NEW"/site/*.deb; do echo "$(dpkg-deb -f "$f" Package) $(dpkg-deb -f "$f" Version)"; done > "$m/tmp/movecheck/want.txt"
-flock /home/claude/.dpkg.lock chroot "$m" bash -c '
+flock "$LOCK" chroot "$m" bash -c '
 export DEBIAN_FRONTEND=noninteractive
 U=/tmp/movecheck
 fails=0

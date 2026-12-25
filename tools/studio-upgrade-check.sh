@@ -6,12 +6,14 @@
 #   tools/studio-upgrade-check.sh <machine> <old build folder> <new build folder>
 # A build folder is what packaging/build-suite.sh writes: the installer and site/.
 set -u
+HERE="$(cd "$(dirname "$0")/.." && pwd)"
+LOCK=${LOCK:-${TMPDIR:-/tmp}/bpss-dpkg.lock}
 m=${1:?machine, e.g. /srv/jammy}
 OLD=${2:?the previous build folder}
 NEW=${3:?the new build folder}
 OLDRUN=$(ls "$OLD"/bpss-*-installer.run | head -1)
 NEWRUN=$(ls "$NEW"/bpss-*-installer.run | head -1)
-/home/claude/mounts.sh >/dev/null 2>&1
+"$HERE/tools/mounts.sh" >/dev/null 2>&1
 rm -rf "$m/tmp/upcheck"; mkdir -p "$m/tmp/upcheck/site"
 cp "$OLDRUN" "$m/tmp/upcheck/old.run"
 cp "$NEWRUN" "$m/tmp/upcheck/new.run"
@@ -23,7 +25,7 @@ for f in "$NEW"/site/*.deb; do
   echo "$(dpkg-deb -f "$f" Package) $(dpkg-deb -f "$f" Version) $kind"
 done \
   > "$m/tmp/upcheck/want.txt"
-flock /home/claude/.dpkg.lock chroot "$m" bash -c '
+flock "$LOCK" chroot "$m" bash -c '
 export DEBIAN_FRONTEND=noninteractive
 U=/tmp/upcheck
 fails=0

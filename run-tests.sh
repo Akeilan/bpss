@@ -203,7 +203,7 @@ if want suite; then
   if [ $SOURCE = 1 ]; then
     export GABLE_BIN="$GB" DRAW_BIN="$PAINT_SRC/target/release/bpss-paint" SHEETS_PYTHONPATH="$SHEET_SRC/app"
   fi
-  if [ -n "$(ls -t /home/claude/suite-out/bpss-*-installer.run 2>/dev/null | head -1)" ]; then
+  if [ -n "$(ls -t "${SUITE_OUT:-$HERE/out}"/bpss-*-installer.run 2>/dev/null | head -1)" ]; then
     out=$(bash "$HERE/tests/keyring_rotation.sh" 2>&1); rc=$?
     n=$(echo "$out" | grep -cE '^  (PASS|FAIL)'); f=$(echo "$out" | grep -cE '^  FAIL')
     [ $rc -ne 0 ] && [ "$f" = "0" ] && f="error"

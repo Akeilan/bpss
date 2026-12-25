@@ -23,6 +23,7 @@ NEW="${3:?the candidate .deb}"
 OLD="${4:-}"
 M=${MACHINE:-/srv/jammy}
 XD=${XD:-96}
+LOCK=${LOCK:-${TMPDIR:-/tmp}/bpss-dpkg.lock}
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 
@@ -34,7 +35,7 @@ if [ -z "$OLD" ]; then
   if [ -z "$PUB" ]; then
     PUB="$WORK/published"
     git clone -q --depth 1 --branch gh-pages \
-      "${BPSS_STUDIO_PAGES_REMOTE:-https://github.com/Akeilan/FolioStudio}" "$PUB" >/dev/null 2>&1 || true
+      "${BPSS_PAGES_REMOTE:-https://github.com/Akeilan/${BPSS_PAGES_REPO:-bpss}}" "$PUB" >/dev/null 2>&1 || true
   fi
   OLD="$(ls "$PUB"/${PKG}_*.deb 2>/dev/null | head -1)"
 fi
@@ -56,7 +57,7 @@ dump() {   # dump <deb> <out.json> <source tree to drive it with>
   cp -r "$src"/tests/* "$M/tmp/surface/t/" 2>/dev/null
   cp "$HERE/tests/surface.py" "$M/tmp/surface/t/surface.py"
   cp "$deb" "$M/tmp/surface/pkg.deb" || return 2
-  if ! flock /home/claude/.dpkg.lock chroot "$M" bash -c \
+  if ! flock "$LOCK" chroot "$M" bash -c \
       "DEBIAN_FRONTEND=noninteractive apt-get install -y -q --allow-downgrades /tmp/surface/pkg.deb \
        >/tmp/surface/install.log 2>&1"; then
     echo "X4-05: $(basename "$deb") would not install:" >&2

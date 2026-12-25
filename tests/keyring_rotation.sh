@@ -7,9 +7,14 @@
 # apt reported NO_PUBKEY for file:/var/lib/bpss on every update from then on.
 #
 #   tests/keyring_rotation.sh [machine]       default /srv/jammy; RUN= the installer
+# SUITE_OUT = the build-suite.sh output folder (default out/ in this checkout); LOCK = the lock that keeps
+# two scripts from running dpkg in the same machine at once.
 set -u
+HERE="$(cd "$(dirname "$0")/.." && pwd)"
+SUITE_OUT=${SUITE_OUT:-$HERE/out}
+LOCK=${LOCK:-${TMPDIR:-/tmp}/bpss-dpkg.lock}
 M=${1:-/srv/jammy}
-RUN=${RUN:-$(ls -t /home/claude/suite-out/bpss-*-installer.run 2>/dev/null | head -1)}
+RUN=${RUN:-$(ls -t "$SUITE_OUT"/bpss-*-installer.run 2>/dev/null | head -1)}
 [ -f "$RUN" ] || { echo "no installer: build one with packaging/build-suite.sh"; exit 2; }
 KEY=/usr/share/keyrings/bpss-archive-keyring.gpg
 LOCAL_KEY=/usr/share/keyrings/bpss-local-keyring.gpg
@@ -40,7 +45,7 @@ apt-get update -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/bpss.list \
                -o Dir::Etc::sourceparts=/dev/null -o APT::Get::List-Cleanup=0 2>&1 |
   grep -iE 'NO_PUBKEY|InRelease|^W:|^E:' | sed 's/^/  /'
 SH
-out=$(flock /home/claude/.dpkg.lock chroot "$M" bash /tmp/kr.sh 2>&1)
+out=$(flock "$LOCK" chroot "$M" bash /tmp/kr.sh 2>&1)
 echo "$out" | sed 's/^/    /'
 
 echo "-- checks"
@@ -57,7 +62,7 @@ ck "rotating the archive key leaves the on-disk repository verifiable" \
 # a machine already in the broken state: installing over it must repair the layout
 if [ -n "${PREV_RUN:-}" ] && [ -f "$PREV_RUN" ]; then
   cp "$PREV_RUN" "$M/tmp/studio-prev.run"
-  rep=$(flock /home/claude/.dpkg.lock chroot "$M" bash -c '
+  rep=$(flock "$LOCK" chroot "$M" bash -c '
     BPSS_STUDIO_SOURCE=https://127.0.0.1:9/ sh /tmp/studio-prev.run --repo-only >/dev/null 2>&1
     BPSS_STUDIO_SOURCE=https://127.0.0.1:9/ sh /tmp/studio-installer.run --repo-only >/dev/null 2>&1
     grep "file:/var/lib/bpss" /etc/apt/sources.list.d/bpss.list')
@@ -66,8 +71,8 @@ if [ -n "${PREV_RUN:-}" ] && [ -f "$PREV_RUN" ]; then
 fi
 
 # the ordinary path: a source that answers leaves no on-disk copy and no keyring for it
-cp -r /home/claude/suite-out/site "$M/tmp/onlinerepo" 2>/dev/null || true
-on=$(flock /home/claude/.dpkg.lock chroot "$M" bash -c '
+cp -r "$SUITE_OUT/site" "$M/tmp/onlinerepo" 2>/dev/null || true
+on=$(flock "$LOCK" chroot "$M" bash -c '
   BPSS_STUDIO_SOURCE=file:/tmp/onlinerepo sh /tmp/studio-installer.run --repo-only >/tmp/kr2.log 2>&1
   echo "LIST: $(cat /etc/apt/sources.list.d/bpss.list | tr "\n" "|")"
   echo "REPO-LEFT: $([ -d /var/lib/bpss ] && echo yes || echo no)"
@@ -79,7 +84,7 @@ ck "no on-disk copy is left behind" "$(echo "$on" | grep -c 'REPO-LEFT: no')"
 ck "no keyring for it is left behind" "$(echo "$on" | grep -c 'LOCALKEY-LEFT: no')"
 
 # --remove takes both keyrings away
-left=$(flock /home/claude/.dpkg.lock chroot "$M" bash -c "sh /tmp/studio-installer.run --remove >/dev/null 2>&1; ls /usr/share/keyrings/bpss-*-keyring.gpg 2>/dev/null | wc -l")
+left=$(flock "$LOCK" chroot "$M" bash -c "sh /tmp/studio-installer.run --remove >/dev/null 2>&1; ls /usr/share/keyrings/bpss-*-keyring.gpg 2>/dev/null | wc -l")
 ck "--remove takes both keyrings away" "$([ "$left" = 0 ] && echo 1 || echo 0)" "$left left"
 rm -rf "$OTHER"
 echo "keyring_rotation: pass=$pass fail=$fail"
