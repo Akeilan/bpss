@@ -52,8 +52,6 @@ done
 for app in bpss-writer bpss-slides; do
   [ -d "$ROOT/$app" ] || continue
   put "$HERE/shared/backdrop.py" "$ROOT/$app/${PKG[$app]}/backdrop.py"
-  mkdir -p "$ROOT/$app/share/backdrops"
-  put "$HERE/shared/backdrops/river.jpg" "$ROOT/$app/share/backdrops/river.jpg"
 done
 for app in "${!PKG[@]}"; do
   [ -d "$ROOT/$app" ] || continue
