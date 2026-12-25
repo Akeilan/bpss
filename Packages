@@ -1,15 +1,15 @@
 Package: bpss
-Version: 2.6.13
+Version: 2.6.14
 Architecture: all
 Maintainer: BPSS contributors
-Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.43.4), bpss-sheet (>= 0.27.4), bpss-slides (>= 0.16.4), bpss-paint (>= 1.18.2), bpss-model (>= 2.13.3), bpss-music (>= 1.1.2), bpss-video (>= 0.23.4), bpss-assistant (>= 0.3.10)
+Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.43.5), bpss-sheet (>= 0.27.4), bpss-slides (>= 0.16.5), bpss-paint (>= 1.18.2), bpss-model (>= 2.13.3), bpss-music (>= 1.1.2), bpss-video (>= 0.23.4), bpss-assistant (>= 0.3.10)
 Conflicts: folio-studio, folio-suite
 Replaces: folio-studio, folio-suite
-Filename: ./bpss_2.6.13_all.deb
+Filename: ./bpss_2.6.14_all.deb
 Size: 3716
-MD5sum: 671d40a4b88e003c9d1d48a12c9ad9d7
-SHA1: 9a7d4d7b45efe6a2808aa934f2f1a9074dac52f7
-SHA256: 03a33ed72f7593dadd62bb94b4b2d372fc21f568a04faa5dac59399849035b29
+MD5sum: dbe4ca4de3bc916b71c909252f50e070
+SHA1: 0d39485a6c8f20f8522fa39c6abf1a4f4f00548f
+SHA256: 91f7b5255b286b544001a3a1096e17ab1f5fd60a5e0b72f1e678d71f4354208d
 Section: metapackages
 Priority: optional
 Description: Basic Productivity Software Suite
@@ -279,20 +279,20 @@ Description: spreadsheet with a ribbon, .xlsx as its native format
  it lossless: whatever it doesn't understand is saved back untouched.
 
 Package: bpss-slides
-Version: 0.16.4
+Version: 0.16.5
 Architecture: amd64
 Maintainer: BPSS contributors
-Installed-Size: 13028
+Installed-Size: 12808
 Depends: python3 (>= 3.10), libc6 (>= 2.34), libcairo2, libfreetype6, libpango-1.0-0, libpangocairo-1.0-0, libglib2.0-0, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, librsvg2-common, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation, python3-cryptography, python3-shapely, fontconfig
 Recommends: xdg-utils, python3-enchant, hunspell-en-us | hunspell-dictionary, mythes-en-us | mythes-dictionary, bpss-video | ffmpeg, gir1.2-gstreamer-1.0, gstreamer1.0-gtk3, gstreamer1.0-plugins-good, gstreamer1.0-libav
 Suggests: libreoffice-impress-nogui | libreoffice-impress
 Conflicts: folio-show, folio-deliver
 Replaces: folio-show, folio-deliver
-Filename: ./bpss-slides_0.16.4_amd64.deb
-Size: 5094416
-MD5sum: 75fd681363fbbcb41ce5a88e42515ed2
-SHA1: 774495286d4a25692f1df7b1cf9094a372c52e2b
-SHA256: 0143cf06c97aef030881097936e7fe74e33b0c3e3050ec53e7bbed99d0c660bb
+Filename: ./bpss-slides_0.16.5_amd64.deb
+Size: 4874060
+MD5sum: fb2261c76eab2a89aa602a94f456dfa6
+SHA1: 7fc16050cc4cf6e93109ea2509a340101c24d3ee
+SHA256: 8c9313fd1d27307c94f74326c3bde50fa7031b3831f3aa0148d1e12a25688134
 Section: editors
 Priority: optional
 Description: presentation program
@@ -331,19 +331,19 @@ Description: video editor
  Part of the Basic Productivity Software Suite.
 
 Package: bpss-writer
-Version: 2.43.4
+Version: 2.43.5
 Architecture: amd64
 Maintainer: BPSS contributors
-Installed-Size: 24736
+Installed-Size: 20496
 Depends: python3 (>= 3.10), libc6 (>= 2.35), libcairo2, libfreetype6, python3-gi, python3-gi-cairo, python3-cryptography, gir1.2-gtk-3.0, gir1.2-poppler-0.18, python3-enchant, python3-pil, librsvg2-common, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation
 Recommends: hunspell-en-us | hunspell-dictionary, mythes-en-us, hyphen-en-us, cups-client, xdg-utils, fonts-dejavu-extra, fonts-lmodern, python3-speechd, speech-dispatcher, espeak-ng
 Conflicts: folio-page, folio-writer
 Replaces: folio-page, folio-writer
-Filename: ./bpss-writer_2.43.4_amd64.deb
-Size: 7965120
-MD5sum: 625e42baef3bb851912401aaa4a2f538
-SHA1: 86db1e0ba76a7cf8b7e7d65f0e792d0b59adc037
-SHA256: e03bff0a28af4d1b3768ff3bd179506f949d26f6eba7313c8e23aab89ad03f18
+Filename: ./bpss-writer_2.43.5_amd64.deb
+Size: 6894624
+MD5sum: 3dfc594f374001d58cfb7d9af21144bd
+SHA1: 6545a815da801f3565d5228837c99fbbc6ae6b7a
+SHA256: 06b17704993557fd5f48d53f7f24f8603cd28c7e17820548da04437cb40876f0
 Section: editors
 Priority: optional
 Description: word processor with a ribbon, .docx as its native format
