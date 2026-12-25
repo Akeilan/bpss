@@ -17,6 +17,6 @@ resolve. Facts only: nothing here chooses a licence.
 ## Solar desktop projects
 
 - **Orrery** (`~/src/orrery/LICENSE`), **SolarBase** (`~/src/solarbase/LICENSE`), and
-  **Software Library** (`~/src/software-library/LICENSE`, local-only) now carry MIT `LICENSE`
-  files (`Copyright (c) 2026 Akeilan`). Their package `copyright` files still need a matching
-  wording pass; `solarbase`'s GTK app theme derives from Mint-L-Dark-Purple (GPL-3+).
+  **Software Library** (`~/src/software-library/LICENSE`, local-only) carry MIT `LICENSE`
+  files (`Copyright (c) 2026 Akeilan`), and their package `copyright` files are synced to MIT
+  (2026-12-25). `solarbase`'s GTK app theme stays GPL-3+ (derived from Mint-L-Dark-Purple).
