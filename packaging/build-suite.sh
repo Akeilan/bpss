@@ -41,6 +41,7 @@ done
 # what BPSS Assistant runs on: its libraries, its listening model and first voice, Whisper in two halves,
 # and its extra voices
 for p in bpss-assistant-runtime bpss-assistant-speech bpss-assistant-whisper-1 bpss-assistant-whisper-2 \
+         bpss-assistant-kokoro-1 bpss-assistant-kokoro-2 \
          bpss-assistant-voice-norman bpss-assistant-voice-aru bpss-assistant-voice-northern-english-male; do
   f="$(newest $p)"
   [ -n "$f" ] || { echo "missing $p in $DEBS" >&2; exit 1; }
