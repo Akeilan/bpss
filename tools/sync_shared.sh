@@ -39,6 +39,7 @@ for app in bpss-writer bpss-sheet bpss-slides bpss-video; do
   [ -d "$ROOT/$app" ] || continue
   put "$HERE/shared/keytips.py" "$ROOT/$app/${PKG[$app]}/keytips.py"
   put "$HERE/shared/screentips.py" "$ROOT/$app/${PKG[$app]}/screentips.py"
+  put "$HERE/shared/retro_icons.py" "$ROOT/$app/${PKG[$app]}/retro_icons.py"
 done
 for app in bpss-sheet bpss-slides bpss-music bpss-video; do
   [ -d "$ROOT/$app" ] || continue
