@@ -72,8 +72,8 @@ Wayland. Every app's `tools/release.sh` runs exactly that: source tests, then th
 on `/srv/jammy`, `/srv/nolo` (22.04 without LibreOffice) and `/srv/noble`, then a Wayland pass on
 24.04. Other operating systems and processors are not part of a release (Product Owner).
 
-`windows/` and `packaging/fedora/` are earlier ports. They still use the suite's old names and are
-not built or tested by a release.
+`windows/` is an earlier port. It still uses the suite's old names and is not built or tested by a
+release.
 
 ## Releases
 
