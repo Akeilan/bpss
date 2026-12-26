@@ -1,15 +1,15 @@
 Package: bpss
-Version: 2.6.18
+Version: 2.6.19
 Architecture: all
 Maintainer: BPSS contributors
-Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.43.6), bpss-sheet (>= 0.27.5), bpss-slides (>= 0.16.6), bpss-paint (>= 1.18.3), bpss-model (>= 2.13.4), bpss-music (>= 1.1.2), bpss-video (>= 0.23.5), bpss-assistant (>= 0.4.3)
+Depends: bpss-fonts (>= 1.0.0), bpss-writer (>= 2.43.6), bpss-sheet (>= 0.27.5), bpss-slides (>= 0.16.7), bpss-paint (>= 1.18.3), bpss-model (>= 2.13.4), bpss-music (>= 1.1.2), bpss-video (>= 0.23.5), bpss-assistant (>= 0.4.4)
 Conflicts: folio-studio, folio-suite
 Replaces: folio-studio, folio-suite
-Filename: ./bpss_2.6.18_all.deb
-Size: 3716
-MD5sum: 0c212a972af84defff16530a0046bc6b
-SHA1: e1b2c1b46fa1bab2f4dbcfd70ec24b310c322c17
-SHA256: e7f76596e1c13db8d7b7364687040d9a410ec9779bec9363876a8c2f0b7736de
+Filename: ./bpss_2.6.19_all.deb
+Size: 3712
+MD5sum: 36e2b3df6b5667ba77c8ef9be2799ad5
+SHA1: cdf88f9f197b7476ecccdc1492134f012bb1310f
+SHA256: b6e7c125d29d8e510446ff9030b99e912bdebb95edc57ce84151c67156879401
 Section: metapackages
 Priority: optional
 Description: Basic Productivity Software Suite
@@ -20,17 +20,17 @@ Description: Basic Productivity Software Suite
  Software Updater.
 
 Package: bpss-assistant
-Version: 0.4.3
+Version: 0.4.4
 Architecture: all
 Maintainer: BPSS contributors
 Installed-Size: 480
 Depends: python3 (>= 3.12), python3 (<< 3.13), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, gir1.2-xapp-1.0 | gir1.2-ayatanaappindicator3-0.1, gstreamer1.0-plugins-good, gstreamer1.0-libav, espeak-ng, pulseaudio-utils | pipewire-bin, fonts-dejavu-core, bpss-assistant-runtime (>= 1.0.0), bpss-assistant-speech (>= 1.0.0), bpss-assistant-whisper-1 (>= 1.0.0), bpss-assistant-whisper-2 (>= 1.0.0)
 Recommends: yt-dlp, bpss-assistant-kokoro-1 (>= 1.0.0), bpss-assistant-voice-norman (>= 1.0.0), bpss-assistant-voice-aru (>= 1.0.0), bpss-assistant-voice-northern-english-male (>= 1.0.0)
-Filename: ./bpss-assistant_0.4.3_all.deb
-Size: 90064
-MD5sum: f3bd92c14971881bd8d273639c0c68e8
-SHA1: d2cb8114ebd62a5bfcd09d82892ff7f99bdaa70c
-SHA256: e968d7b0b590029154c32d03a807fd0280f5b5ce86fa3b03898da6eb62eb57a0
+Filename: ./bpss-assistant_0.4.4_all.deb
+Size: 90268
+MD5sum: 2873ded6555cd60a3f08b551e6fe986e
+SHA1: 319bc73c64ebc0e7047701c50b100c9538c244fb
+SHA256: 117146ad292e35b9390cace05378704cdba24570475f594e2446d406a6c875f4
 Section: utils
 Priority: optional
 Description: voice assistant for timers, reminders, schedules and songs
@@ -312,20 +312,20 @@ Description: spreadsheet with a ribbon, .xlsx as its native format
  it lossless: whatever it doesn't understand is saved back untouched.
 
 Package: bpss-slides
-Version: 0.16.6
+Version: 0.16.7
 Architecture: amd64
 Maintainer: BPSS contributors
-Installed-Size: 12832
+Installed-Size: 12828
 Depends: python3 (>= 3.10), libc6 (>= 2.34), libcairo2, libfreetype6, libpango-1.0-0, libpangocairo-1.0-0, libglib2.0-0, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, librsvg2-common, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation, python3-cryptography, python3-shapely, fontconfig
 Recommends: xdg-utils, python3-enchant, hunspell-en-us | hunspell-dictionary, mythes-en-us | mythes-dictionary, bpss-video | ffmpeg, gir1.2-gstreamer-1.0, gstreamer1.0-gtk3, gstreamer1.0-plugins-good, gstreamer1.0-libav
 Suggests: libreoffice-impress-nogui | libreoffice-impress
 Conflicts: folio-show, folio-deliver
 Replaces: folio-show, folio-deliver
-Filename: ./bpss-slides_0.16.6_amd64.deb
-Size: 4877132
-MD5sum: 76668bf71ff6d16fec6c2df5e7df626a
-SHA1: c0e205d60aaf2cb2255f3b676b6c0e20420388bf
-SHA256: 49aa7d389779c00808454933057936b92cc090c2bba2293f768657b1358051d6
+Filename: ./bpss-slides_0.16.7_amd64.deb
+Size: 4877136
+MD5sum: f3b7c4b4e2d44a1d73b09342da512db1
+SHA1: 638724b16105127fde28221d18bf4903e98143bb
+SHA256: 7541319d8a7113b38e1860a3e1f6ea5e6a10040ef80a1c9197016b6f5f0d2adb
 Section: editors
 Priority: optional
 Description: presentation program
